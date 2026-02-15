@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=3D Auto Studio
+Comment=Automatización de renderizado 3D con auto-orientación
+Exec="/home/alan/Documentos/3D Auto-Studio/venv/bin/python" "/home/alan/Documentos/3D Auto-Studio/studio_gui.py"
+Icon=/home/alan/Documentos/3D Auto-Studio/icon.png
+Terminal=false
+Categories=Graphics;3DGraphics;Photography;
+Keywords=3D;render;STL;Blender;automation;
+StartupNotify=true
